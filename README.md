@@ -81,7 +81,7 @@ Under `pretrained_ckpts/Open-Sora-Plan-v1.0.0`, you can find the StyleGAN checkp
 
 ## Evaluation on the token-bench
 
-We provide the basic scripts to compute the common evaluation metrics for video tokenizer reonctruction, including `PSNR`, `SSIM`, and `lpips`. Use the code to compute metrics between two folders as below
+We provide the basic scripts to compute the common evaluation metrics for video tokenizer reconstruction, including `PSNR`, `SSIM`, and `lpips`. Use the code to compute metrics between two folders as below
 
 ```
 python3 -m token_bench.metrics_cli --mode=lpips \
